@@ -146,17 +146,3 @@ make coverage        # coverage report
 - [`PRESENTATION.md`](PRESENTATION.md) — presentation notes
 - `DarkStore_Project_Report.docx` — detailed project report
 
----
-
-## Author
-
-**Ashish Chhabra**
-
-- GitHub: [@AshC2004](https://github.com/AshC2004)
-- LinkedIn: [chhabra-ashish-be](https://www.linkedin.com/in/chhabra-ashish-be)
-
----
-
-## License
-
-This project is shared for academic and demonstration purposes. Add a `LICENSE` file to specify reuse terms before any production or commercial use.
